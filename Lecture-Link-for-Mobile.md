@@ -36,6 +36,7 @@ vodfilepath: "TH22/VOD2102631120"
 `https://streaming-cenc.toshin.com/TH22/VOD2102631120/1.0/WV/300/VOD2102631120.mpd`
 
 `keySystem: "com.microsoft.playready"` is supported.
+
 The same keyId as the widevine.
 
 ### url,url_normalspeed,url_highspeed
@@ -44,6 +45,7 @@ The same keyId as the widevine.
 
 ### ticket
 DRM License Server URI is `https://drm.toshin.com/drmapi/wv/nagase?custom_data=$ticket`
+
 Key system is "com.widevine.alpha"
 
 ### deviceid
@@ -52,17 +54,21 @@ Key system is "com.widevine.alpha"
 ## MPD-DASH
 
 ### audio
+```
 audioSamplingRate: 48000
 bandwidth: 128000
 ​​​channelsCount: 2
 ​​​​codecs: "mp4a.40.2"
 keyId: "9c51f26fcba046578f251b378b82233a"
 originalId: "VOD2102631120_a"
+```
 
 ### video
+```
 bandwidth: 287000
 codecs: "avc1.4D401F"
 frameRate: 29.97002997002997
 originalId: "VOD2102631120_v"
 height: 480
 width: 852
+```
