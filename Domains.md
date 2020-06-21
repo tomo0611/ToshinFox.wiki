@@ -1,37 +1,24 @@
-# *.toshin.com
-
-### toshin.com
-
-`Main Host`
+### Main
 * PHP,5.3.3
 * Apache,2.2.15
 
-### pos.toshin.com
-
-`PoS(Point of Study) Main Server`
+### `PoS(Point of Study) Main`
 * IIS,6.0
 * ASP.NET
 
-### pos2.toshin.com
-
-`PoS(Point of Study) API Server for Web and Mobile Apps`
+###  `PoS2(Point of Study) API Server for Web and Mobile Apps`
 * Microsoft-IIS/6.0
 
-### olt.toshin.com
+### olt
 
 `Test after lecture, OLT seems to a short of Optical Line Termination`
 * IIS,8.5
 * ASP.NET
 
-### test.toshin.com
+### test
 
 `This is test host of PoS. There are a lot of features not implmented in production server. As the ip is different from production server. But when main server is busy, this server,too!`
 * Microsoft-IIS/6.0
-
-## Review
-Almost of these server's ISP is `KVH KVH Co.,Ltd`.
-
-But some uses `HOTNET HOKKAIDO TELECOMMUNICATIONS NETWORK Co., Inc.`,`UCOM ARTERIA Networks Corporation`,`INFOSPHERE NTT PC Communications, Inc.`(for mail) and `FINE Canon IT Solutions Inc.`.
 
 ## Alert
 
