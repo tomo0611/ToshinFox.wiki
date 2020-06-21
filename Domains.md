@@ -59,7 +59,3 @@ PHP 7.4.6 was released in 2020-05-14.
 PHP 5.3.3 was released in 2009-06-30, and its supports are out in 2014-08-14.
 
 [Official Site](https://www.php.net/eol.php) says they are Unsupported Branches. Needless to say, no supports for php 5.x.
-
-## Conclution
-
-Nagase group should hire **good enginners** as soon as possible. All of technology in use are **ALL OUTDATED**.
